@@ -2,7 +2,7 @@
 
 # Hola a todos!
 
- - En este repo vas a encontrar el paso a paso para conocer las bases de HTML5 y CSS3 a travez de sus elementos y funcionalidades.
+ - En este repo vas a encontrar el paso a paso para conocer las bases de HTML5 y CSS3 a través de sus elementos y funcionalidades.
  - Tambien, a medida que avanzan los commits, incrementa el nivel hasta que lleguemos a la propuesta final...
 
 ### Cúal es la propuesta? 😒
